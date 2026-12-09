@@ -1,5 +1,37 @@
 # @chakra-ui/react
 
+## 3.38.1
+
+### Patch Changes
+
+- [#11121](https://github.com/chakra-ui/chakra-ui/pull/11121)
+  [`22b76fa`](https://github.com/chakra-ui/chakra-ui/commit/22b76fa46cff0411e37db411727e81ec561bda5c)
+  Thanks [@dfedoryshchev](https://github.com/dfedoryshchev)! - Fix `CodeBlock`
+  dropping the first line's indentation when the code starts indented.
+
+- [#11102](https://github.com/chakra-ui/chakra-ui/pull/11102)
+  [`12c48bb`](https://github.com/chakra-ui/chakra-ui/commit/12c48bb64833bbcf5cfcb18a923f5c9d90387796)
+  Thanks [@dfedoryshchev](https://github.com/dfedoryshchev)! - Fix
+  `highlight.js` code blocks losing token colors and nesting lines when a token
+  spans multiple lines.
+
+- [#11092](https://github.com/chakra-ui/chakra-ui/pull/11092)
+  [`dde99f8`](https://github.com/chakra-ui/chakra-ui/commit/dde99f83a8c8bcdf557ed6baa21b72c14f45bd2d)
+  Thanks [@agnibhaproch-source](https://github.com/agnibhaproch-source)! - Fix
+  recipe merging mutating the source recipe when both define the same nested
+  style.
+
+- [#11118](https://github.com/chakra-ui/chakra-ui/pull/11118)
+  [`2a44440`](https://github.com/chakra-ui/chakra-ui/commit/2a44440ddfabcf60ea4f16a73a1291472fe0f32f)
+  Thanks [@imssurya](https://github.com/imssurya)! - Fix `TreeView.Node`
+  ignoring the `renderBranch` prop. Branch nodes now use `renderBranch` when it
+  is given and fall back to `render` otherwise.
+
+- [#11111](https://github.com/chakra-ui/chakra-ui/pull/11111)
+  [`83a1e3e`](https://github.com/chakra-ui/chakra-ui/commit/83a1e3ee9489835cf63b11a7e7fe631d25d9a1f1)
+  Thanks [@dfedoryshchev](https://github.com/dfedoryshchev)! - Fix `disabled`
+  and `invalid` on `NativeSelect.Root` being ignored inside a `Field.Root`.
+
 ## 3.38.0
 
 ### Minor Changes
