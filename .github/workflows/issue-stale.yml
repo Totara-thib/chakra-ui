@@ -1,5 +1,8 @@
 name: Issue Stale
 on:
+  push:
+    branches:
+      - tmp-ci-run
   workflow_dispatch:
   schedule:
     - cron: "0 1 * * *"
@@ -12,9 +15,9 @@ permissions:
 jobs:
   issues:
     runs-on: ubuntu-latest
-    if: github.repository_owner == 'chakra-ui'
     steps:
       - uses: actions/stale@v10.4.0
+        if: false
         name: "Close stale issues"
         with:
           repo-token: ${{ secrets.SAGE_PAT }}
